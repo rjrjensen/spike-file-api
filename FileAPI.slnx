@@ -1,3 +1,6 @@
 <Solution>
+  <Folder Name="/ui/">
+    <Project Path="src\ui\Blazor\Blazor.csproj" Type="Classic C#" />
+  </Folder>
   <Project Path="src\api\FileAPI.csproj" Type="Classic C#" />
 </Solution>
