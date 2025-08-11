@@ -1,6 +1,9 @@
-@FileAPI_HostAddress = http://localhost:5249
+@api = http://localhost:5249
 
-GET {{FileAPI_HostAddress}}/weatherforecast/
-Accept: application/json
+### Get OpenAPI spec
 
-###
+GET {{api}}/openapi/v1.json
+
+### Get a file
+
+GET {{api}}/files/Eloquent_JavaScript.pdf
