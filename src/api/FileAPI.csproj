@@ -1,0 +1,97 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.0-preview.5.25277.114"/>
+    </ItemGroup>
+
+    <ItemGroup>
+      <Content Update="Blazor\Layout\NavMenu.razor.css">
+        <Link>BlazorApp1\Layout\NavMenu.razor.css</Link>
+      </Content>
+      <Content Update="Blazor\Layout\MainLayout.razor.css">
+        <Link>BlazorApp1\Layout\MainLayout.razor.css</Link>
+      </Content>
+      <Content Update="Blazor\wwwroot\sample-data\weather.json">
+        <Link>BlazorApp1\wwwroot\sample-data\weather.json</Link>
+      </Content>
+      <Content Update="Blazor\wwwroot\appsettings.json">
+        <Link>BlazorApp1\wwwroot\appsettings.json</Link>
+      </Content>
+      <Content Update="Blazor\wwwroot\appsettings.Development.json">
+        <Link>BlazorApp1\wwwroot\appsettings.Development.json</Link>
+      </Content>
+      <Content Update="Blazor\Properties\launchSettings.json">
+        <Link>BlazorApp1\Properties\launchSettings.json</Link>
+      </Content>
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Update="Blazor\wwwroot\css\app.css">
+        <Link>BlazorApp1\wwwroot\css\app.css</Link>
+      </None>
+      <None Update="Blazor\wwwroot\lib\bootstrap\dist\js\bootstrap.js">
+        <Link>BlazorApp1\wwwroot\lib\bootstrap\dist\js\bootstrap.js</Link>
+      </None>
+      <None Update="Blazor\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js">
+        <Link>BlazorApp1\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js</Link>
+      </None>
+      <None Update="Blazor\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js">
+        <Link>BlazorApp1\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js</Link>
+      </None>
+      <None Update="Blazor\wwwroot\lib\bootstrap\dist\css\bootstrap.css">
+        <Link>BlazorApp1\wwwroot\lib\bootstrap\dist\css\bootstrap.css</Link>
+      </None>
+      <None Update="Blazor\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css">
+        <Link>BlazorApp1\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css</Link>
+      </None>
+      <None Update="Blazor\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css">
+        <Link>BlazorApp1\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css</Link>
+      </None>
+      <None Update="Blazor\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css">
+        <Link>BlazorApp1\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css</Link>
+      </None>
+      <None Update="Blazor\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css">
+        <Link>BlazorApp1\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css</Link>
+      </None>
+      <None Update="Blazor\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css">
+        <Link>BlazorApp1\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css</Link>
+      </None>
+      <None Update="Blazor\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css">
+        <Link>BlazorApp1\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css</Link>
+      </None>
+      <None Update="Blazor\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css">
+        <Link>BlazorApp1\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css</Link>
+      </None>
+      <None Update="Blazor\wwwroot\index.html">
+        <Link>BlazorApp1\wwwroot\index.html</Link>
+      </None>
+      <None Update="Blazor\wwwroot\favicon.png">
+        <Link>BlazorApp1\wwwroot\favicon.png</Link>
+      </None>
+      <None Update="Blazor\wwwroot\icon-192.png">
+        <Link>BlazorApp1\wwwroot\icon-192.png</Link>
+      </None>
+      <None Update="Blazor\wwwroot\icon-512.png">
+        <Link>BlazorApp1\wwwroot\icon-512.png</Link>
+      </None>
+      <None Update="Blazor\wwwroot\manifest.webmanifest">
+        <Link>BlazorApp1\wwwroot\manifest.webmanifest</Link>
+      </None>
+      <None Update="Blazor\wwwroot\service-worker.published.js">
+        <Link>BlazorApp1\wwwroot\service-worker.published.js</Link>
+      </None>
+    </ItemGroup>
+
+    <ItemGroup>
+      <Compile Update="Blazor\Program.cs">
+        <Link>BlazorApp1\Program.cs</Link>
+      </Compile>
+    </ItemGroup>
+
+</Project>
